@@ -66,14 +66,6 @@ npm run build
 npm run preview
 ```
 
-## Deployment (Vercel)
-
-1. Push code to GitHub
-2. Import repository in [Vercel Dashboard](https://vercel.com)
-3. Framework: **Vite** | Build: `npm run build` | Output: `dist`
-4. No environment variables needed
-5. `vercel.json` handles SPA routing rewrites automatically
-
 ## Session Security
 
 - Sessions expire after **5 minutes** (configurable in `constants/index.js`)
